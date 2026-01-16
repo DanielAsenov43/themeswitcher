@@ -1,0 +1,17 @@
+{
+    "name": "daw202/apitest",
+    "require-dev": {
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Daw202\\Apitest\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Daniel Asénov",
+            "email": "dasenovp01@educantabria.es"
+        }
+    ]
+}
